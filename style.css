@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: url("assets/background.jpg") center center/cover no-repeat fixed;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.overlay {
+    width: 100%;
+    min-height: 100vh;
+    background: rgba(0, 0, 0, .40);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.card {
+    width: 100%;
+    max-width: 700px;
+    background: rgba(20, 20, 40, .70);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 25px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 0 35px rgba(60, 12, 144, 0.55);
+}
+
+.logo {
+    max-width: 90%;
+    margin: 0 auto 20px;
+    display: block;
+    filter: drop-shadow(0 0 20px #050408);
+    transition: .4s;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+}
+
+h1 {
+    font-size: 65px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    color: #fff;
+    text-shadow: 0 0 10px #080119, 0 0 20px #7b4dff, 0 0 40px #7b4dff;
+    margin-top: 10px;
+}
+
+h3 {
+    font-size: 24px;
+    color: #d8c8ff;
+    margin: 15px 0 30px;
+    font-style: italic;
+    text-shadow: 0 0 10px rgba(123, 77, 255, .7);
+}
+
+.welcome {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+p {
+    line-height: 1.8;
+    color: #ddd;
+}
+
+h2 {
+    margin: 30px 0 15px;
+    color: #fff;
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    padding: 8px;
+    color: #eee;
+}
+
+.social {
+    margin: 30px 0;
+}
+
+.social a {
+    color: white;
+    font-size: 28px;
+    margin: 0 12px;
+    transition: .3s;
+}
+
+.social a:hover {
+    color: #8b5cff;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.buttons a {
+    text-decoration: none;
+    background: #6b3cff;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.buttons a:hover {
+    background: #8b5cff;
+    transform: translateY(-3px);
+}
+
+@media(max-width:700px) {
+    .card {
+        padding: 25px;
+    }
+    .buttons {
+        grid-template-columns: 1fr;
+    }
+    h1 {
+        font-size: 34px;
+    }
+    .logo {
+        width: 800px;
+    }
+}
